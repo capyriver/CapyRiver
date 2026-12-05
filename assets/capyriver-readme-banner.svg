@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="CapyRiver Downloads · Official CapyRiver app downloads.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="CapyRiver.ai · Official CapyRiver app downloads.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1E140F"/>
@@ -18,8 +18,8 @@
   <circle cx="1180" cy="360" r="160" fill="#E39A6F" opacity="0.08"/>
 
   <!-- title (textLength pins widths so any fallback font fits) -->
-  <text x="80" y="170" textLength="710" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#FFF6EE">CapyRiver <tspan fill="url(#accent)">Downloads</tspan></text>
-  <text x="84" y="222" textLength="495" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#E8D5C7">Official CapyRiver app downloads.</text>
+  <text x="80" y="170" textLength="515" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#FFF6EE">CapyRiver<tspan fill="url(#accent)">.ai</tspan></text>
+  <text x="84" y="222" textLength="495" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#E8D5C7">Official CapyRiver.ai app downloads.</text>
   <text x="84" y="262" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#B89A87">Windows and Android releases · versioned files · SHA-256</text>
   <rect x="84" y="294" width="452" height="50" rx="25" fill="#120C09" stroke="#C97752" stroke-opacity="0.7"/>
   <g transform="translate(106 307)" fill="#FFD9C2">
