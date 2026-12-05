@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Official CapyRiver.ai app downloads.</strong><br />Windows and Android releases · versioned files · SHA-256</p>
 
-<p align="center"><a href="https://github.com/capyriver/CapyRiver-Downloads/releases"><img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Releases</a> &nbsp;·&nbsp; <a href="https://capyriver.pages.dev/"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> Website</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver"><img src="assets/icons/capy-heart.svg" width="30" height="30" alt="" align="absmiddle" /> CapyRiver</a></p>
+<p align="center"><a href="https://github.com/capyriver/CapyRiver.ai/releases"><img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Releases</a> &nbsp;·&nbsp; <a href="https://capyriver.pages.dev/"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> Website</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver"><img src="assets/icons/capy-heart.svg" width="30" height="30" alt="" align="absmiddle" /> CapyRiver</a></p>
 
 <p align="center"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> <a href="#en"><b>English</b></a> &nbsp;·&nbsp; <a href="#zh"><b>简体中文</b></a> &nbsp;·&nbsp; <a href="#ru"><b>Русский</b></a> &nbsp;·&nbsp; <a href="#kk"><b>Қазақша</b></a></p>
 
@@ -26,7 +26,7 @@
 
 **Good to know:** The first Android model download needs internet and space for about 1.22 GiB of weights. After setup, ordinary chat can work offline. If setup stalls, check connection and free space. There is no iOS package listed.
 
-Official release files for CapyRiver.ai. For Windows, you can get `CapyRiver.ai.exe` from [v1.0.6](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.6). For Android ARM64, the APK is in [v1.0.4](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.4). Both releases include SHA-256 checksum files. This is the download repository, not the application source. It also hosts the separate [Soup DevOps benchmark write-up](devops-inference-2xt4/README.md).
+Official release files for CapyRiver.ai. For Windows, you can get `CapyRiver.ai.exe` from [v1.0.6](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.6). For Android ARM64, the APK is in [v1.0.4](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.4). Both releases include SHA-256 checksum files. This is the download repository, not the application source. It also hosts the separate [Soup DevOps benchmark write-up](devops-inference-2xt4/README.md).
 
 ---
 
@@ -44,7 +44,7 @@ Official release files for CapyRiver.ai. For Windows, you can get `CapyRiver.ai.
 
 **注意事项:** Android 首次下载模型需联网，并为约 1.22 GiB 的权重预留空间。设置完成后，普通聊天可离线使用。安装停滞时检查网络和可用空间。当前未列出 iOS 包。
 
-这里提供 CapyRiver.ai 的官方发行文件。Windows 版 `CapyRiver.ai.exe` 见 [v1.0.6](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.6)，Android ARM64 的 APK 见 [v1.0.4](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.4)。两个版本均附有 SHA-256 校验文件。这里是下载仓库，不是应用的源码仓库。另附 [Soup DevOps 基准测试说明](devops-inference-2xt4/README.md)。
+这里提供 CapyRiver.ai 的官方发行文件。Windows 版 `CapyRiver.ai.exe` 见 [v1.0.6](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.6)，Android ARM64 的 APK 见 [v1.0.4](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.4)。两个版本均附有 SHA-256 校验文件。这里是下载仓库，不是应用的源码仓库。另附 [Soup DevOps 基准测试说明](devops-inference-2xt4/README.md)。
 
 ---
 
@@ -62,7 +62,7 @@ Official release files for CapyRiver.ai. For Windows, you can get `CapyRiver.ai.
 
 **Что важно:** На Android для первой загрузки модели нужны интернет и примерно 1,22 ГиБ под веса. Затем обычный чат работает офлайн. Если загрузка встала, проверь соединение и свободное место. Сборка для iOS не указана.
 
-Официальные файлы релизов CapyRiver.ai. Для Windows скачай `CapyRiver.ai.exe` из [v1.0.6](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.6), для Android ARM64 скачай APK из [v1.0.4](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.4). В обоих релизах есть файлы контрольных сумм SHA-256. Это репозиторий загрузок, а не исходников приложения. Здесь также лежит отдельный [отчёт о бенчмарке Soup DevOps](devops-inference-2xt4/README.md).
+Официальные файлы релизов CapyRiver.ai. Для Windows скачай `CapyRiver.ai.exe` из [v1.0.6](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.6), для Android ARM64 скачай APK из [v1.0.4](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.4). В обоих релизах есть файлы контрольных сумм SHA-256. Это репозиторий загрузок, а не исходников приложения. Здесь также лежит отдельный [отчёт о бенчмарке Soup DevOps](devops-inference-2xt4/README.md).
 
 ---
 
@@ -80,5 +80,5 @@ Official release files for CapyRiver.ai. For Windows, you can get `CapyRiver.ai.
 
 **Ескеріңіз:** Android-та модельді алғаш жүктеуге интернет және салмақтарға шамамен 1,22 ГиБ орын қажет. Содан кейін кәдімгі чат офлайн жұмыс істейді. Жүктеу тоқтап қалса, байланыс пен бос орынды тексеріңіз. iOS жинағы тізімде жоқ.
 
-Мұнда CapyRiver.ai қолданбасының ресми шығарылымдары бар. Windows үшін `CapyRiver.ai.exe` файлын [v1.0.6](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.6) нұсқасынан, Android ARM64 үшін APK файлын [v1.0.4](https://github.com/capyriver/CapyRiver-Downloads/releases/tag/v1.0.4) нұсқасынан жүктеуге болады. Екі шығарылымда да SHA-256 бақылау сомалары берілген. Бұл бастапқы код емес, жүктеу репозиторийі. Мұнда бөлек [Soup DevOps сынағының есебі](devops-inference-2xt4/README.md) де бар.
+Мұнда CapyRiver.ai қолданбасының ресми шығарылымдары бар. Windows үшін `CapyRiver.ai.exe` файлын [v1.0.6](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.6) нұсқасынан, Android ARM64 үшін APK файлын [v1.0.4](https://github.com/capyriver/CapyRiver.ai/releases/tag/v1.0.4) нұсқасынан жүктеуге болады. Екі шығарылымда да SHA-256 бақылау сомалары берілген. Бұл бастапқы код емес, жүктеу репозиторийі. Мұнда бөлек [Soup DevOps сынағының есебі](devops-inference-2xt4/README.md) де бар.
 
