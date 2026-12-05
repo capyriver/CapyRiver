@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Official CapyRiver.ai app downloads.</strong><br />Windows and Android releases · versioned files · SHA-256</p>
 
-<p align="center"><a href="https://github.com/capyriver/CapyRiver.ai/releases"><img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Releases</a> &nbsp;·&nbsp; <a href="https://capyriver.pages.dev/"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> Website</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver"><img src="assets/icons/capy-heart.svg" width="30" height="30" alt="" align="absmiddle" /> CapyRiver</a></p>
+<p align="center"><a href="https://github.com/capyriver/CapyRiver.ai/releases"><img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Releases</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver"><img src="assets/icons/capy-heart.svg" width="30" height="30" alt="" align="absmiddle" /> CapyRiver</a></p>
 
 <p align="center"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> <a href="#en"><b>English</b></a> &nbsp;·&nbsp; <a href="#zh"><b>简体中文</b></a> &nbsp;·&nbsp; <a href="#ru"><b>Русский</b></a> &nbsp;·&nbsp; <a href="#kk"><b>Қазақша</b></a></p>
 
