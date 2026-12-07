@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/capyriver-readme-banner.svg" width="100%" alt="CapyRiver: Official CapyRiver app downloads." />
+  <img src="assets/capyriver-readme-banner-classic.svg" width="100%" alt="CapyRiver: Official CapyRiver app downloads." />
 </p>
 
 <h1 align="center">CapyRiver</h1>
